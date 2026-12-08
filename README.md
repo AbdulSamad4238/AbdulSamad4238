@@ -1,53 +1,64 @@
-<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Abdul Samad Shaik</h1>
+<h1 align="center">Hey 👋 I'm Abdul Samad Shaik</h1>
 
-<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
+<p align="center">
+  <b>Data Analytics & Data Science Mentor</b> · Aspiring Data Analyst / Junior Data Scientist
+</p>
 
 ## 📌 About Me
-- 💡 <em><em>✏️ A sentence about you and what you do.</em></em>
+- 🎓 B.Tech in CSE (AI & ML), 2020–2024
+- 👨‍🏫 Data Science Mentor at **Full Stack Academy** since July 2025, teaching data analytics, machine learning, deep learning and AI
+- 📊 I build dashboards, ML models and NLP / computer vision projects
+- 🔍 Open to **Data Analyst** and **Junior Data Scientist** roles
+- 📫 Reach me on [LinkedIn](www.linkedin.com/in/abdul-samad-shaik-data-scientist)
 
-## 📊 GitHub Stats & Trophies
+## 🚀 Featured Projects
+
+| Project | What it does | Tech |
+|---|---|---|
+| [**Global Superstore Sales Dashboard**](https://github.com/AbdulSamad4238/global-superstore-ecommerce-sales-dashboard) | 5-page dashboard on 51K+ order lines (2012–2015), with a BRD and a 10-slide findings deck | Power BI, DAX, Excel, PowerPoint |
+| [**ReviewSense**](https://github.com/AbdulSamad4238/ReviewSense-Sentiment-Analysis) | Movie review sentiment analyzer with spell correction and batch CSV prediction. 91.6% accuracy on 6,000 unseen reviews | Python, scikit-learn, pandas, Streamlit |
+| [**Real-Time Object Detection & Tracking**](https://github.com/AbdulSamad4238/Object_detection) | Detects persons, bicycles and cars in video with multi-object tracking and persistent IDs | Python, YOLOv8, OpenCV, NumPy |
+| **Student Performance Prediction** | End-to-end ML notebook: EDA, regression models, feature importance, risk classification | Python, scikit-learn |
+
+## 🛠️ Skills & Tools
+
+> ## Programming & Query
 <p align="center">
-  <!-- <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=abdulsamad4238"><img src="https://www.gitskins.com/api/section/stats?username=abdulsamad4238&theme=github-dark&mode=dark" alt="abdulsamad4238's GitHub Stats" width="49%" /></a> -->
-  <img src="https://streak-stats.demolab.com/?user=abdulsamad4238&theme=nightowl&hide_border=true&cache_seconds=86400" alt="abdulsamad4238's GitHub Streak"  />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="48" height="48" alt="Python" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" width="48" height="48" alt="SQL" />
 </p>
 
-<!-- <p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=abdulsamad4238&theme=github-dark&mode=dark" alt="Top Languages" />
-</p> -->
+> ## Data Analysis & ML
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=abdulsamad4238&theme=github-dark&mode=dark" alt="Abdul Samad Shaik's GitHub Trophies" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg" width="48" height="48" alt="Pandas" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/numpy/numpy-original.svg" width="48" height="48" alt="NumPy" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/scikitlearn/scikitlearn-original.svg" width="48" height="48" alt="scikit-learn" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/opencv/opencv-original.svg" width="48" height="48" alt="OpenCV" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/jupyter/jupyter-original.svg" width="48" height="48" alt="Jupyter" />
 </p>
+
+> ## Visualization & Apps
 <p align="center">
-  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=abdulsamad4238&theme=github-dark&mode=dark" alt="abdulsamad4238's Activity Graph" />
+  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/streamlit/streamlit-original.svg" width="48" height="48" alt="Streamlit" />
 </p>
-
-## 🛠️ Languages & Tools
-
-> ## Programming Languages
-<p align="center">  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" style="margin: 4px;" /> </p>
-
-> ## Frontend
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" alt="Bootstrap" width="48" height="48" style="margin: 4px;" /></p>
-
-> ## Backend
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="48" height="48" style="margin: 4px;" /></p>
-
-> ## Database
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="48" height="48" style="margin: 4px;" /></p>
-
-> ## DevOps & Cloud
-<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="Azure" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" width="48" height="48" style="margin: 4px;" /></p>
+<p align="center"><sub>Power BI · DAX · Excel · PowerPoint</sub></p>
 
 > ## Tools
-<p align="center"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /> </p>
+<p align="center">
+  <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" width="48" height="48" alt="Git" />
+  <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" width="48" height="48" alt="VS Code" />
+</p>
+
+## 📊 GitHub Stats
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=abdulsamad4238&theme=nightowl&hide_border=true&cache_seconds=86400" alt="GitHub Streak" />
+</p>
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=abdulsamad4238&theme=github-dark&mode=dark" alt="GitHub Stats" />
+</p>
 
 ## 🔗 Connect with Me
-<p align="center"><a href="https://www.linkedin.com/in/your-handle" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=jyotirmaybiswas.workspace@gmail.com&amp;su=Connecting%20with%20Abdul%20Samad%20Shaik" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p>
-
-<div align="center">
-  <!---->
-</div>
-
-<p align="center"><sub>Abdul Samad Shaik</sub></p>
-
-<p align="center"><sub>Abdul Samad Shaik · <a href="https://www.gitskins.com/readme-generator?template=community-data-science-5h56">Data Science</a> template by <a href="https://www.gitskins.com/creators/Jyotirmay-ai">@Jyotirmay-ai</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=abdulsamad4238">GitSkins</a></sub></p>
+<p align="center">
+  <a href="YOUR_LINKEDIN_URL"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" width="40" height="40" alt="LinkedIn" /></a>
+  <a href="mailto:YOUR_EMAIL"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" width="40" height="40" alt="Gmail" /></a>
+</p>
